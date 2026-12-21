@@ -1,0 +1,40 @@
+.about-banner {
+    background: #242a34;
+    color: white;
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.about-banner h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.about-banner p {
+    color: #ddd;
+    font-size: 18px;
+}
+
+.about-content {
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 0 30px;
+}
+
+.history-card {
+    padding: 35px;
+    margin-bottom: 25px;
+    background: #f7f7f7;
+    border-radius: 12px;
+    border-left: 5px solid #e85b36;
+}
+
+.history-card h2 {
+    color: #252a33;
+    margin-bottom: 20px;
+}
+
+.history-card p {
+    color: #555;
+    line-height: 1.9;
+}

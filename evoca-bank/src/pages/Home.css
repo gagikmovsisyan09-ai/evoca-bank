@@ -1,0 +1,13 @@
+.home {
+    min-height: 600px;
+}
+
+.hero {
+    min-height: 520px;
+    background: linear-gradient(110deg, #20252d, #515a68);
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
