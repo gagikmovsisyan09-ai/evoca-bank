@@ -33,3 +33,11 @@ dist/
 **/dist/
 .env
 **/.env
+
+node_modules/
+**/node_modules/
+dist/
+.env
+
+/package.json
+/package-lock.json
