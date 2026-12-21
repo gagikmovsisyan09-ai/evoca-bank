@@ -11,3 +11,13 @@
     color: white;
 }
 
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content span {
+    color: #f17a55;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
